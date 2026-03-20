@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ContactApp | Lab 2.2.5</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-shell">
+        <header class="topbar">
+            <div class="brand">
+                <span class="logo-icon">📁</span>
+                <div>
+                    <h1>ContactApp</h1>
+                    <p class="brand-subtitle">Lab 2.2.5 - Data Types NetAcad</p>
+                </div>
+            </div>
+            <div class="status-pill">Estável</div>
+        </header>
+
+        <main class="workspace">
+            <section class="panel" id="lab-output-panel">
+                <div class="panel-header">
+                    <h2>Saída do Laboratório</h2>
+                    <span class="badge">Resultado</span>
+                </div>
+                <div class="cards-grid" id="lab-output">
+                    <p class="loading">Sincronizando contatos...</p>
+                </div>
+            </section>
+
+            <section class="panel" id="database-panel">
+                <div class="panel-header">
+                    <h2>Base de Dados Atualizada</h2>
+                    <span class="badge">Lista</span>
+                </div>
+                <div class="scroll-area">
+                    <ul class="contact-list" id="full-list"></ul>
+                </div>
+            </section>
+        </main>
+
+        <footer class="app-footer">
+            <p>💡 Abra o console com <code>F12</code> para ver os logs detalhados do JavaScript.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
